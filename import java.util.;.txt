@@ -1,0 +1,29 @@
+import java.util.*;
+public class Main
+{
+    public static void main(String[] args) 
+    {
+        System.out.println("Enter number: ");
+        Scanner nu = new Scanner(System.in);
+        int a = nu.nextInt();
+        if(a%2==0)
+        {
+            System.out.print("Even");
+        }
+        else
+        {
+            System.out.print("odd");
+        }
+        }
+ }
+
+out put
+
+
+Enter number: 
+6
+Even
+
+Enter number: 
+31
+odd
